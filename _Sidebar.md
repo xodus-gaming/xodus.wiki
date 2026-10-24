@@ -3,6 +3,7 @@
   * [MSAUserLogin](MSAUserLogin)
   * [gamepass](gamepass)
   * [gameruntime](gameruntime)
+  * [savefileformat](savefileformat)
   * [titlestorage](titlestorage)
   * [xboxlive](xboxlive)
   * [xboxservices](xboxservices)
