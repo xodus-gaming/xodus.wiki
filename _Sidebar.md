@@ -1,4 +1,7 @@
 [Home](Home)
+* [msixvc](msixvc)
+  * [encryption](encryption)
+  * [integrity](integrity)
 * [xbox](xbox)
   * [MSAUserLogin](MSAUserLogin)
   * [gamepass](gamepass)
